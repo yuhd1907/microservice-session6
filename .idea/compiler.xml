@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$APPLICATION_HOME_DIR$/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.46/a5cfe99fdf320e84955ef653f2ce1bf789d11385/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="service-category.main" />
+        <module name="service-category.test" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="medical-discovery-server" target="17" />
+      <module name="medical-discovery-server.main" target="17" />
+      <module name="medical-discovery-server.test" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="eureka-server" options="-parameters" />
+      <module name="eureka-server.main" options="-parameters" />
+      <module name="eureka-server.test" options="-parameters" />
+      <module name="medical-discovery-server" options="-parameters" />
+      <module name="medical-discovery-server.main" options="-parameters" />
+      <module name="medical-discovery-server.test" options="-parameters" />
+      <module name="service-category" options="-parameters" />
+      <module name="service-category.main" options="-parameters" />
+      <module name="service-category.test" options="-parameters" />
+    </option>
+  </component>
+</project>
